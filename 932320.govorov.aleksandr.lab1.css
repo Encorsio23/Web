@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    color: white;
+}
+
+h1, h2, h3{
+    text-align: left;
+}
+
+h1{
+    margin-top: 0;
+    padding-top: 0;
+}
+
+h2{
+    letter-spacing: 2px;
+}
+
+h3{
+    margin-bottom: -10px;
+}
+
+li{
+    text-align: left;
+    margin: 8px 0 8px 30px;
+    padding-left: 10px;
+}
+
+table{
+    border: solid 1px silver;
+}
+
+td{
+    width: 60px;
+    height: 40px;
+    border: solid 1px silver;
+    text-align: center;
+}
+
+.blueBlock{
+    background-color: blue;
+    margin: 0 auto;
+    padding: 20px 40px;
+    width: 40%;
+    max-width: 900px;
+    color: white;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.head {
+    overflow: hidden;
+    margin: 15px 0;
+    text-align: left;
+}
+
+.text{
+    text-align: left;
+    line-height: 1.6;
+}
+
+.circle{
+    width: 100px;
+    height: 100px;
+    margin: 0 10px 20px 0;
+    float: left;
+    border: 5px solid white;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 40px;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 15px 0;
+}
+
+.image{
+    position: absolute;
+    bottom: 247px;
+    right: 485px;
+    max-width: 200px;
+}
+
+.Value{
+    letter-spacing: 5px;
+}
+
+.styles{
+    text-align: left;
+}
+
+.Link{
+    color:red;
+    text-decoration: underline;
+}
+
+.text{
+    line-height: 90%;
+}
+
+.text2{
+    line-height: 150%; 
+    margin-bottom: 0;
+}
+
+header{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: green;
+}
+
+footer{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: green;
+    margin-top: 0; 
+}
